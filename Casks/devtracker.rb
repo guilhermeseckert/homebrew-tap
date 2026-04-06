@@ -11,6 +11,11 @@ cask "devtracker" do
 
   app "DevTracker.app"
 
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-cr", "#{appdir}/DevTracker.app"]
+  end
+
   zap trash: [
     "~/Library/Application Support/com.devtracker.DevTracker",
     "~/Library/LaunchAgents/com.devtracker.app.plist",
