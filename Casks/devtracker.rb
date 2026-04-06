@@ -1,5 +1,5 @@
 cask "devtracker" do
-  version "0.1.0"
+  version "0.2.0"
   sha256 :no_check
 
   url "https://github.com/guilhermeseckert/devtracker/releases/download/v#{version}/DevTracker_#{version}_aarch64.dmg"
